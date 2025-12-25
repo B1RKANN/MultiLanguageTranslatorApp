@@ -1,0 +1,18 @@
+# Visual Studio
+.vs/
+[Oo]bj/
+[Bb]in/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
